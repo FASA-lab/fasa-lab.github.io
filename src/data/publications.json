@@ -3,7 +3,7 @@
   "id": "ndss-2027",
   "title": "VMLog: Exit-Free Hypervisor-Enforced Protection for Audit Logging under a Compromised Kernel",
   "authors": "Junil Yeo and Kyu Hyung Lee",
-  "venue": "In Proceedings of the 34th Network and Distributed System Security Symposium (NDSS)",
+  "venue": "In Proceedings of the 34th Network and Distributed System Security Symposium (NDSS), to appear",
   "abbr": "NDSS 2027",
   "year": 2027,
   "group": "2027",
