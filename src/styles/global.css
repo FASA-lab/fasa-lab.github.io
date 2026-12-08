@@ -357,7 +357,10 @@ a.lockup{flex-direction:row;align-items:center}
 .wordmark{font-family:"Oswald",var(--sans);font-weight:600;text-transform:uppercase;letter-spacing:.02em;white-space:nowrap}
 .wordmark sup{font-size:.5em;line-height:0;vertical-align:.95em;color:var(--accent);margin:0 .04em 0 .02em;font-weight:600}
 .hero-title .wordmark{display:inline-block;font-size:clamp(4rem,2.4rem + 7vw,7.5rem);line-height:.95;letter-spacing:.03em}
-.hero-fullname{margin:var(--s3) 0 0;font:600 clamp(1rem,.9rem + .5vw,1.25rem)/1.35 var(--serif);color:var(--fg);max-width:34rem}
+.hero-fullname{margin:var(--s3) 0 0;font:400 clamp(1rem,.9rem + .5vw,1.25rem)/1.35 var(--serif);color:var(--fg);max-width:34rem}
+.hero-fullname b{font-weight:700}
+/* One line on wider screens: shrink to fit the hero column */
+@media (min-width:48rem){.hero-head{container-type:inline-size}.hero-fullname{max-width:none;white-space:nowrap;font-size:min(1.25rem,2.3cqi)}}
 .hero-tagline{margin-top:var(--s3)}
 /* Masthead right: wordmark over the full name */
 .masthead-lab{align-items:flex-end;gap:.35rem}
