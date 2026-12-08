@@ -7,7 +7,7 @@ import config from '../../site.config.json';
 import lab from '../data/lab.json';
 import pubs from '../data/publications.json';
 import people from '../data/people.json';
-import { url, isDev, isTodo, visibleAreas } from '../utils';
+import { url, visibleAreas } from '../utils';
 // Key Publications: the "big four" security venues (IEEE S&P, USENIX Security, ACM CCS, NDSS) plus ICSE, newest first, max 12.
 const TOP_VENUES = /^(S&P|Security|CCS|NDSS|ICSE)\b/;
 const recent = pubs.filter((p) => p.abbr && TOP_VENUES.test(p.abbr)).sort((a, b) => b.year - a.year).slice(0, 12);
@@ -16,7 +16,6 @@ const currentPeople = people.filter((p) => p.status === 'current');
 const cur = currentPeople.length;
 const alum = people.length - cur;
 const areas = visibleAreas(lab.researchAreas);
-const tagTodo = isTodo(lab.tagline);
 const pi = lab.pi;
 const projects: Record<string, number> = lab.currentProjects ?? {};
 const totalProjects = Object.values(projects).reduce((a, b) => a + b, 0);
@@ -29,9 +28,7 @@ const initials = pi.name.split(' ').map((w) => w[0]).join('');
       <div class="hero-head">
         <p class="hero-eyebrow">{lab.heroEyebrow}</p>
         <h1 class="hero-title"><Wordmark /></h1>
-        <p class="hero-fullname">{config.fullName}</p>
-        {!tagTodo && <p class="hero-tagline">{lab.tagline}</p>}
-        {tagTodo && isDev && <p class="hero-tagline todo">{lab.tagline}</p>}
+        <p class="hero-fullname">{config.fullName.split(/(\s+)/).map((w) => (/^\s+$/.test(w) || /^(and|of)$/i.test(w) ? w : <><b>{w[0]}</b>{w.slice(1)}</>))}</p>
       </div>
       <div class="hero-pi">
         <div class="hero-photo">
