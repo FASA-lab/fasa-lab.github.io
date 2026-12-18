@@ -12,6 +12,19 @@
   "type": null,
   "links": []
  },
+  {
+  "id": "iclr-2027",
+  "title": "ReCoverMem: Risk-Controlled Trust in Compressed Agent Memory",
+  "authors": "Chan Aristella Lu, Arya Fayyazi, Jin Lu, Kyu Hyung Lee, Mehdi Kamal, and Massoud Pedram",
+  "venue": "In Proceedings of The Fifteenth International Conference on Learning Representations (ICLR), to appear",
+  "abbr": "ICLR 2027",
+  "year": 2027,
+  "group": "2027",
+  "award": null,
+  "link": null,
+  "type": null,
+  "links": []
+ },
  {
   "id": "securecomm-2026",
   "title": "The Bridge to the Quantum Fortress: How Do Hybrid Cloud Attacks Exploit the Quantum Core?",
