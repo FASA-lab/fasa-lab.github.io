@@ -9,7 +9,7 @@ import pubs from '../data/publications.json';
 import people from '../data/people.json';
 import { url, visibleAreas } from '../utils';
 // Key Publications: the "big four" security venues (IEEE S&P, USENIX Security, ACM CCS, NDSS) plus ICSE, newest first, max 12.
-const TOP_VENUES = /^(S&P|Security|CCS|NDSS|ICSE)\b/;
+const TOP_VENUES = /^(S&P|Security|CCS|NDSS|ICSE|ICLR)\b/;
 const recent = pubs.filter((p) => p.abbr && TOP_VENUES.test(p.abbr)).sort((a, b) => b.year - a.year).slice(0, 12);
 const PERSONAL = lab.pi.home;
 const currentPeople = people.filter((p) => p.status === 'current');
